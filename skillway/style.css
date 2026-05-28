@@ -1,0 +1,259 @@
+* {
+box-sizing: border-box;
+}
+
+img {
+display: block;
+max-inline-size: 100%;
+}
+
+h1 {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: #283448;
+}
+
+h2 {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: #283448;
+}
+
+h3 {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: #283448;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #35373B;
+}
+
+.button-primary {
+    border-radius: 100px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #4A79B7;
+    color: #F5F5F9;
+    border: none;
+    padding: 8px 24px;
+}
+
+.button-secondary {
+    border-radius: 100px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #F5F5F9;
+    color: #4A79B7;
+    border-color: #282828;
+    padding: 8px 24px;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #F5F5F9;
+    padding: 24px 70px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-items {
+    list-style: none;
+    gap: 32px;
+    display: flex;
+    flex-direction: row;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #35373B;
+    padding: 0px;
+    margin: 0px;
+}
+
+nav img {
+    width: 120px;
+    height: auto;
+}
+
+.hero-style {
+    background-color: #F0F2FA;
+    padding: 156px 70px 80px 70px;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-layout {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    @media (width < 800px) {
+        flex-direction: column;
+        gap: 48px;
+        text-align: center;
+    }
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    max-width: 372px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+
+    @media (width < 800px) {
+        flex-direction: column;
+    }
+}
+
+.hero-style h1 {
+  margin-bottom: 0px;
+}
+
+.hero-layout img {
+    width: 550px;
+    height: auto;
+}
+
+.course-style {
+    background-color: #F5F5F9;
+    padding: 80px 70px;
+}
+
+.course-container {
+    max-width: 1200px;
+    margin: 0px auto;
+}
+
+.course-layout {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.course-list {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(3, 1fr);
+
+    @media (width < 800px) {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+.course-card {
+    background-color: #F5F5F9;
+    padding: 20px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+}
+
+.course-card img {
+    border-radius: 16px;
+}
+
+.journey-style {
+    background-color: #F0F2FA;
+    padding: 80px 70px;
+}
+
+.journey-container {
+    max-width: 1200px;
+    margin: 0px auto;
+}
+
+.journey-layout {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.journey-list {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+
+    @media (width < 800px) {
+        flex-direction: column;
+    }
+}
+
+.journey-card {
+    background-color: #F5F5F9;
+    padding: 20px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+}
+
+.journey-card img {
+    border-radius: 16px;
+}
+
+footer {
+    background-color: #F5F5F9;
+    padding: 24px 70px 8px 70px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    justify-content: center;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    @media (width < 800px) {
+        flex-direction: column;
+        gap: 24px;
+        align-items: center;
+    }
+}
+
+.footer-items ul {
+    list-style: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #35373B;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-layout img {
+    width: 184px;
+    height: auto;
+}
